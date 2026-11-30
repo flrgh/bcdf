@@ -103,7 +103,7 @@ impl List {
             .all(&app.db)
             .await?;
 
-        let mut tab = list::table([("path", Plain), ("createded", Plain), ("updated", Plain)]);
+        let mut tab = list::table([("path", Plain), ("created", Plain), ("updated", Plain)]);
 
         for scrape in scrapes {
             tab.add_row([
